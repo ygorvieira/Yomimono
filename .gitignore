@@ -1,0 +1,24 @@
+# Build artifacts
+bin/
+obj/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# .NET
+*.DotSettings
+*.DotSettings.user

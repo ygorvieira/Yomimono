@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Yomimono.Cli/Yomimono.Cli.csproj" />
+    <Project Path="src/Yomimono.Core/Yomimono.Core.csproj" />
+    <Project Path="src/Yomimono.PdfReader/Yomimono.PdfReader.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Yomimono.Tests/Yomimono.Tests.csproj" />
+  </Folder>
+</Solution>
